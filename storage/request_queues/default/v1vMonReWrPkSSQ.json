@@ -1,0 +1,9 @@
+{
+	"id": "v1vMonReWrPkSSQ",
+	"json": "{\"id\":\"v1vMonReWrPkSSQ\",\"url\":\"https://warehouse-theme-metal.myshopify.com/products/samsung-qn75q8f-flat-75a-qled-4k-uhd-8-series-smart-tv\",\"loadedUrl\":\"https://warehouse-theme-metal.myshopify.com/products/samsung-qn75q8f-flat-75a-qled-4k-uhd-8-series-smart-tv\",\"uniqueKey\":\"https://warehouse-theme-metal.myshopify.com/products/samsung-qn75q8f-flat-75a-qled-4k-uhd-8-series-smart-tv\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"enqueueStrategy\":\"same-hostname\",\"state\":4}},\"handledAt\":\"2025-02-20T21:59:56.825Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://warehouse-theme-metal.myshopify.com/products/samsung-qn75q8f-flat-75a-qled-4k-uhd-8-series-smart-tv",
+	"url": "https://warehouse-theme-metal.myshopify.com/products/samsung-qn75q8f-flat-75a-qled-4k-uhd-8-series-smart-tv"
+}

@@ -1,0 +1,9 @@
+{
+	"id": "31ijuJl5YJlne35",
+	"json": "{\"id\":\"31ijuJl5YJlne35\",\"url\":\"https://warehouse-theme-metal.myshopify.com/collections/sales\",\"loadedUrl\":\"https://warehouse-theme-metal.myshopify.com/collections/sales\",\"uniqueKey\":\"https://warehouse-theme-metal.myshopify.com/collections/sales\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"label\":\"start-url\",\"__crawlee\":{\"state\":4}},\"handledAt\":\"2025-02-20T21:59:51.132Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://warehouse-theme-metal.myshopify.com/collections/sales",
+	"url": "https://warehouse-theme-metal.myshopify.com/collections/sales"
+}
